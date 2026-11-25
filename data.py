@@ -1,7 +1,3 @@
-def get_animallist():
-  animals = ["Hund","katt","apa"]
-  return animals
-
-animals = get_animallist()
-print(animals[2])
-print(animals[0])
+def get_temperatur():
+    temperatures = ["1","28","40","-12","abbe"]
+    return temperatures
