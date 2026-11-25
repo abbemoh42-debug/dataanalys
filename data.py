@@ -1,8 +1,10 @@
+def multiplyListItems():
+    newList = createPriceList()
+    sum = 0
+    for enEnskildVariabel in newList:
+        sum = sum * enEnskildVariabel
+    return sum
 
-fruits = ["äpple","apelsin","banan","päron","vindruvor"]
-for fruit in fruits:
- print(fruit)
-
- 
-
-	
+def createPriceList():
+    prices = [12,19,200, 83, 2]
+    return prices
