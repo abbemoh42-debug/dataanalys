@@ -1,6 +1,6 @@
 def multiplyListItems():
     newList = createPriceList()
-    sum = 0
+    sum = 1
     for enEnskildVariabel in newList:
         sum = sum * enEnskildVariabel
     return sum
